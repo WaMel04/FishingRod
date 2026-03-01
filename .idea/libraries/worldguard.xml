@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="worldguard">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/plugin dev/worldguard.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
